@@ -42,11 +42,11 @@ jobs:
   secret-scan:
     permissions:
       contents: read
-    uses: valuecodes/maintain-kit/.github/workflows/secret-scan.yml@e5bf1d24a413d9312cd2051c39ef44ddd9358be5 # v1.0.0
+    uses: valuecodes/maintain-kit/.github/workflows/secret-scan.yml@d2a2abddafb0e2ff53818d43ea87b046a28c48ec # v1.0.2
 
   # actionlint (with shellcheck on `run:` scripts) and zizmor over the workflow
   # and action files.
   workflow-lint:
     permissions:
       contents: read
-    uses: valuecodes/maintain-kit/.github/workflows/workflow-lint.yml@e5bf1d24a413d9312cd2051c39ef44ddd9358be5 # v1.0.0
+    uses: valuecodes/maintain-kit/.github/workflows/workflow-lint.yml@d2a2abddafb0e2ff53818d43ea87b046a28c48ec # v1.0.2
